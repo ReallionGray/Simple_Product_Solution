@@ -1,0 +1,11 @@
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.vs
+.DS_Store
+node_modules/
+client/node_modules/
+client/dist/
+.vscode/
